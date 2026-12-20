@@ -1,15 +1,15 @@
 {
-  "fetched_at_utc": "2026-12-20T02:05:04.895356+00:00",
-  "observation_time_utc": "2026-12-20T01:54:00+00:00",
+  "fetched_at_utc": "2026-12-20T08:03:23.466948+00:00",
+  "observation_time_utc": "2026-12-20T07:54:00+00:00",
   "station_id": "KBOS",
-  "wind_direction": 340,
-  "wind_speed_kt": 11.0,
-  "wind_speed": 5.658884,
+  "wind_direction": 330,
+  "wind_speed_kt": 10.0,
+  "wind_speed": 5.14444,
   "wind_gust_kt": null,
   "wind_gust_10m_ms": null,
-  "temperature_c": 2.2,
+  "temperature_c": -0.6,
   "dewpoint_c": -6.1,
-  "altimeter_hpa": 1017.0,
-  "raw_metar": "METAR KBOS 200154Z 34011KT 10SM OVC055 02/M06 A3003 RMK AO2 SLP169 T00221061",
+  "altimeter_hpa": 1015.0,
+  "raw_metar": "METAR KBOS 200754Z 33010KT 10SM BKN046 M01/M06 A2997 RMK AO2 SLP148 T10061061",
   "source": "aviationweather_metar"
 }
